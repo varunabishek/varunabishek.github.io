@@ -1,6 +1,6 @@
 AUTHOR = 'Varun Abishek'
-SITENAME = 'Varunabishek'
-SITETITLE = 'VarunAbishek'
+SITENAME = 'Varun Abishek'
+SITETITLE = 'Varun Abishek'
 SITEURL = ""
 PATH = "content"
 TIMEZONE = 'Asia/Kolkata'
