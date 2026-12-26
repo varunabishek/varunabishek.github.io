@@ -2,7 +2,7 @@
 
 Personal blog built with [Pelican](https://getpelican.com/) and deployed to GitHub Pages via GitHub Actions.
 
-🔗 **Live site:** [https://varunabishek113.github.io/varunabishek.github.io/](https://varunabishek113.github.io/varunabishek.github.io/)
+🔗 **Live site:** [https://varunabishek.github.io/](https://varunabishek.github.io/)
 
 ## Setup
 
